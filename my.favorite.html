@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Favorite Things ♡</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- 自分のCSS -->
+    <link rel="stylesheet" href="my.favorite.css">
+</head>
+
+<body>
+
+    <!-- ナビゲーションバー -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="#home">My Favorite Things ♡</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#profile">Profile</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#piano">Piano</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#game">Game</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#music">Music</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#food">Food</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cat">Cat</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#character">Character</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- トップページ -->
+    <header class="main-header text-center" id="home">
+        <p class="welcome">WELCOME TO MY PAGE ♡</p>
+        <h1>My Favorite Things</h1>
+        <p>私の好きなものを紹介します！</p>
+        <a href="#profile" class="btn main-btn">START ♡</a>
+    </header>
+
+    <!-- プロフィール -->
+    <section class="container section-area" id="profile">
+        <h2 class="section-title">♡Profile♡</h2>
+
+        <div class="profile-card">
+
+            <!-- 左側：画像だけ -->
+            <div class="profile-image-circle">
+                <img src="harinezumi.JPG" alt="ハリネズミのイラスト" class="profile-image">
+            </div>
+
+            <!-- 右側：プロフィール文字 -->
+            <div class="profile-info">
+                <h3>
+                    My Profile
+                    <span class="profile-icon">♡</span>
+                </h3>
+                <p>名前：ハリネズミ🦔</p>
+                <p>趣味：音楽、ゲーム、動画編集</p>
+                <p>特技：ピアノを弾くこと</p>
+                <p>好きな動物：ハリネズミ、ネコ</p>
+                <p>好きなことをたくさん紹介していきます！</p>
+            </div>
+
+        </div>
+    </section>
+    <!-- 好きなもの -->
+    <section class="container section-area">
+        <h2 class="section-title">♡Favorites♡</h2>
+        <p class="text-center section-description">
+            私のお気に入りを紹介します ♡
+        </p>
+
+        <div class="row g-4">
+
+            <!-- ピアノ -->
+            <div class="col-md-6 col-lg-4" id="piano">
+                <div class="card favorite-card">
+                    <div class="favorite-icon">🎹</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Piano</h3>
+                        <p class="card-text">
+                            好きなクラシック曲や作曲家を紹介します。
+                        </p>
+                        <div class="more-text">
+                            <div class="detail-list">
+                                <p>♡お気に入りの曲♡</p>
+                                <ul>
+                                    <li>水の戯れ</li>
+                                    <li>ピアノソナタ熱情</li>
+                                    <li>木枯らしのエチュード</li>
+                                </ul>
+
+                                <p>♡好きな作曲家♡</p>
+                                <ul>
+                                    <li>ショパン</li>
+                                    <li>リスト</li>
+                                    <li>ベートーヴェン</li>
+                                    <li>ラヴェル</li>
+                                    <li>ドビュッシー</li>
+                                    <li>レスピーギ</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <button class="btn detail-btn">もっと見る</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ゲーム -->
+            <div class="col-md-6 col-lg-4" id="game">
+                <div class="card favorite-card">
+                    <div class="favorite-icon">🎮</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Game</h3>
+                        <p class="card-text">
+                            好きなゲームとその魅力について紹介します。
+                        </p>
+                        <div class="more-text">
+                            <div class="detail-list">
+                                <p>♡好きなゲーム♡</p>
+                                <ul>
+                                    <li>マリオ</li>
+                                    <li>ポケモンGO</li>
+                                    <li>リズム天国</li>
+                                </ul>
+                                <p>♡好きなところ♡</p>
+                                <ul>
+                                    <li>キャラクターが可愛いところ</li>
+                                    <li>ストーリーが面白いところ</li>
+                                </ul>
+                                <p>♡ゲームの楽しみ方♡</p>
+                                <ul>
+                                    <li>ステージをクリアする</li>
+                                    <li>色々なポケモンを捕まえる</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <button class="btn detail-btn">もっと見る</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 好きな音楽 -->
+            <div class="col-md-6 col-lg-4" id="music">
+                <div class="card favorite-card">
+                    <div class="favorite-icon">🎵</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Music</h3>
+                        <p class="card-text">
+                            好きなJPOPとアーティストを紹介します。
+                        </p>
+                        <div class="more-text">
+                            <div class="detail-list">
+                                <p>♡好きな曲♡</p>
+                                <ul>
+                                    <li>好きすぎて滅</li>
+                                    <li>マリーゴールド</li>
+                                </ul>
+                                <p>♡好きなアーティスト♡</p>
+                                <ul>
+                                    <li>なにわ男子</li>
+                                    <li>M!LK</li>
+                                    <li>ミセス</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <button class="btn detail-btn">もっと見る</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 食べ物 -->
+            <div class="col-md-6 col-lg-4" id="food">
+                <div class="card favorite-card">
+                    <div class="favorite-icon">🍰</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Food</h3>
+                        <p class="card-text">
+                            好きな食べ物を紹介します。
+                        </p>
+                        <div class="more-text">
+                            <div class="detail-list">
+                                <p>♡好きな食べ物♡</p>
+                                <ul>
+                                    <li>いちご</li>
+                                    <li>マカロン</li>
+                                    <li>グラタン</li>
+                                </ul>
+                                <p>甘いものが好きです！</p>
+                            </div>
+                        </div>
+                        <button class="btn detail-btn">もっと見る</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ネコ -->
+            <div class="col-md-6 col-lg-4" id="cat">
+                <div class="card favorite-card">
+                    <div class="favorite-icon">🐈</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Cat</h3>
+                        <p class="card-text">
+                            ネコの好きな種類や魅力を紹介します。
+                        </p>
+                        <div class="more-text">
+                            <div class="detail-list">
+                                <p>♡好きな種類♡</p>
+                                <ul>
+                                    <li>ノルウェージャンフォレストキャット</li>
+                                    <li>サイベリアン</li>
+                                    <li>ラグドール</li>
+                                </ul>
+                                <p>♡ネコの好きなところ♡</p>
+                                <ul>
+                                    <li>可愛い鳴き声</li>
+                                    <li>ふわふわな毛</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <button class="btn detail-btn">もっと見る</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- キャラクター・推し -->
+            <div class="col-md-6 col-lg-4" id="character">
+                <div class="card favorite-card">
+                    <div class="favorite-icon">♡</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Character</h3>
+                        <p class="card-text">
+                            好きなキャラクターや推しを紹介します。
+                        </p>
+                        <div class="more-text">
+                            <div class="detail-list">
+                                <p>♡好きなキャラクター♡</p>
+                                <ul>
+                                    <li>パペットスンスン</li>
+                                    <li>ちいかわ</li>
+                                </ul>
+                                <p>♡好きなところ♡</p>
+                                <ul>
+                                    <li>癒されるから</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <button class="btn detail-btn">もっと見る</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- お気に入りボタン -->
+    <section class="container text-center favorite-section">
+        <h2>Thank you for visiting ♡</h2>
+        <p>このページを気に入ってくれたら押してね！</p>
+        <button id="likeButton" class="btn main-btn">
+            ♡ お気に入り
+        </button>
+        <p id="likeMessage"></p>
+    </section>
+
+    <!-- ページの最後 -->
+    <footer class="text-center">
+        <p>My Favorite Things ♡</p>
+        <p>Thank you for visiting my page!</p>
+    </footer>
+
+    <!-- ページ上部へ戻るボタン -->
+    <button id="topButton" class="top-button">↑</button>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- 自分のJavaScript -->
+    <script src="my.favorite.js"></script>
+
+</body>
+
+</html>
